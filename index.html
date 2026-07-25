@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estou Entediado - Frutiger Aero</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="karma-rpg-container" class="hidden"></div>
+    <div id="ambient-bg">
+        <div class="aurora-container">
+            <div class="aurora-layer a1"></div>
+            <div class="aurora-layer a2"></div>
+        </div>
+        <div class="grass-bg"></div>
+    </div>
+    
+    <div id="particle-container"></div>
+
+    <div class="status-bar glass-panel">
+        <div>Cliques Totais: <span id="click-count">0</span></div>
+        <div>Status: <span id="last-action">Iniciando o tédio...</span></div>
+    </div>
+
+    <main id="app">
+        <header class="glass-panel main-header">
+            <h1 class="glass-title">Estou Entediado</h1>
+            <p class="subtitle">O epicentro interativo do absurdo digital.</p>
+        </header>
+
+        <section id="button-grid" class="grid"></section>
+    </main>
+
+    <!-- Modal Base -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content glass-panel">
+            <h2 id="modal-title">Aviso</h2>
+            <p id="modal-text"></p>
+            <div id="modal-prompt-area" class="hidden">
+                <input type="text" id="modal-input" class="frutiger-input" placeholder="Digite aqui...">
+            </div>
+            <button id="close-modal" class="frutiger-btn">OK</button>
+        </div>
+    </div>
+
+    <!-- BSOD Screen -->
+    <div id="bsod" class="hidden bsod-screen">
+        <h1 class="bsod-face">:(</h1>
+        <div class="bsod-content">
+            <p>O seu PC encontrou um problema crítico de TÉDIO e precisa ser reiniciado.</p>
+            <p>Estamos coletando informações que não servem para nada, e em seguida, reiniciaremos para você.</p>
+            <p id="bsod-counter">5% concluído</p>
+            <div class="qr-code-section">
+                <div class="fake-qr"></div>
+                <div class="bsod-text-small">
+                    Para mais suporte, visite https://www.estou-entediado.com/stopcode<br>
+                    Código de parada: FRUTIGER_OVERLOAD
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fake Vista Loading -->
+    <div id="fake-loading" class="hidden loading-screen">
+        <div class="loading-window glass-panel">
+            <h2>Windows Aero está configurando o tédio...</h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar" style="width: 99%;"></div>
+            </div>
+            <p>Travado em 99%. Tempo estimado restante: 300 anos.</p>
+        </div>
+    </div>
+
+    <!-- Virtual Assistant -->
+    <div id="virtual-assistant" class="hidden assistant-container">
+        <div class="speech-bubble glass-panel">
+            Parece que você está entediado. Quer ajuda para não fazer nada?
+        </div>
+        <div class="assistant-character">📎</div>
+    </div>
+
+    <script src="engine.js"></script>
+    <script src="rpg.js"></script>
+    <script src="data.js"></script>
+    <script src="actions.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
